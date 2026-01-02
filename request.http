@@ -1,0 +1,33 @@
+@host=http://localhost:3000
+
+###
+GET {{host}}/
+
+###
+POST {{host}}/api/create-user
+content-type: application/json
+
+{
+    "username": "palash2",
+    "email": "palashmaji3@gmail.com"
+}
+
+###
+GET {{host}}/api/users
+
+###
+GET {{host}}/api/user/4
+
+###
+PUT {{host}}/api/update-user/1
+Content-Type:application/json
+
+{
+    "username": "palash0",
+    "email": "palashmaji0@gmail.com"
+}
+
+
+###
+DELETE {{host}}/api/delete-user/:id
+Content-Type:application/json
